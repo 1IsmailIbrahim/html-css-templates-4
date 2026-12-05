@@ -1,335 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Settings</title>
-    <link rel="stylesheet" href="css/all.min.css" />
-    <link rel="stylesheet" href="css/framework.css" />
-    <link rel="stylesheet" href="css/master.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div class="page d-flex">
-      <div class="sidebar bg-white p-20 p-relative">
-        <h3 class="p-relative txt-c mt-0">Ismail</h3>
-        <ul>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="index.html"
-            >
-              <i class="fa-regular fa-chart-bar fa-fw"></i>
-              <span>Dashboard</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="active d-flex align-center fs-14 c-black rad-6 p-10"
-              href="settings.html"
-            >
-              <i class="fa-solid fa-gear fa-fw"></i>
-              <span>Settings</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="profile.html"
-            >
-              <i class="fa-regular fa-user fa-fw"></i>
-              <span>Profile</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="projects.html"
-            >
-              <i class="fa-solid fa-diagram-project fa-fw"></i>
-              <span>Projects</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="courses.html"
-            >
-              <i class="fa-solid fa-graduation-cap fa-fw"></i>
-              <span>Courses</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="friends.html"
-            >
-              <i class="fa-regular fa-circle-user fa-fw"></i>
-              <span>Friends</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="files.html"
-            >
-              <i class="fa-regular fa-file fa-fw"></i>
-              <span>Files</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="plans.html"
-            >
-              <i class="fa-regular fa-credit-card fa-fw"></i>
-              <span>Plans</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-      <div class="content flow-hidden w-full">
-        <!-- Start Head -->
-        <div class="head bg-white p-15 between-flex">
-          <div class="search p-relative">
-            <input class="p-10" type="search" placeholder="Type A Keyword" />
-          </div>
-          <div class="icons d-flex align-center">
-            <span class="notification p-relative">
-              <i class="fa-regular fa-bell fa-lg"></i>
-            </span>
-            <img src="images/avatar.png" alt="" />
-          </div>
-        </div>
-        <!-- End Head -->
-        <h1 class="p-relative">Settings</h1>
-        <!--Start settings-page -->
-        <div class="settings-page m-20 d-grid gap-20">
-          <!-- Start Settings Box -->
-          <div class="p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Site Control</h2>
-            <p class="mt-0 mb-20 c-grey fs-15">
-              Control The Website If There Is Maintenance
-            </p>
-            <div class="mb-15 between-flex">
-              <div>
-                <span>Website Control</span>
-                <p class="c-grey mt-5 mb-0 fs-13">
-                  Open/Close Website And Type The Reason
-                </p>
-              </div>
-              <div>
-                <label>
-                  <input class="toggle-checkbox" type="checkbox" checked="" />
-                  <div class="toggle-switch"></div>
-                </label>
-              </div>
-            </div>
-            <textarea
-              class="close-message p-10 rad-6 d-block w-full"
-              placeholder="Close Message Content"
-            ></textarea>
-          </div>
-          <!-- End Settings Box -->
-
-          <!-- Start Settings Box -->
-          <div class="p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">General Info</h2>
-            <p class="mt-0 mb-20 c-grey fs-15">
-              General Information About Your Account
-            </p>
-            <div class="mb-15">
-              <label class="fs-14 c-grey d-block mb-10" for="first"
-                >First Name</label
-              >
-              <input
-                class="b-none border-ccc p-10 rad-6 d-block w-full"
-                type="text"
-                id="first"
-                placeholder="First Name"
-              />
-            </div>
-            <div class="mb-15">
-              <label class="fs-14 c-grey d-block mb-5" for="last"
-                >Last Name</label
-              >
-              <input
-                class="b-none border-ccc p-10 rad-6 d-block w-full"
-                id="last"
-                type="text"
-                placeholder="Last Name"
-              />
-            </div>
-            <div>
-              <label class="fs-14 c-grey d-block mb-5" for="email">Email</label>
-              <input
-                class="email b-none border-ccc p-10 rad-6 w-full mr-10"
-                id="email"
-                type="email"
-                value="o@nn.sa"
-                disabled=""
-              />
-              <a class="c-blue" href="#">Change</a>
-            </div>
-          </div>
-          <!-- End Settings Box -->
-
-          <!-- Start Settings Box -->
-          <div class="p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Security Info</h2>
-            <p class="mt-0 mb-20 c-grey fs-15">
-              Security Information About Your Account
-            </p>
-            <div class="sec-box mb-15 between-flex">
-              <div>
-                <span>Password</span>
-                <p class="c-grey mt-5 mb-0 fs-13">Last Change On 25/10/2021</p>
-              </div>
-              <a class="button bg-blue c-white btn-shape" href="#">Change</a>
-            </div>
-            <div class="sec-box mb-15 between-flex">
-              <div>
-                <span>Two-Factor Authentication</span>
-                <p class="c-grey mt-5 mb-0 fs-13">Enable/Disable The Feature</p>
-              </div>
-              <label>
-                <input class="toggle-checkbox" type="checkbox" checked="" />
-                <div class="toggle-switch"></div>
-              </label>
-            </div>
-            <div class="sec-box between-flex">
-              <div>
-                <span>Devices</span>
-                <p class="c-grey mt-5 mb-0 fs-13">
-                  Check The Login Devices List
-                </p>
-              </div>
-              <a class="bg-eee c-black btn-shape" href="#">Devices</a>
-            </div>
-          </div>
-          <!-- End Settings Box -->
-
-          <!-- Start Settings Box -->
-          <div class="social-boxes p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Social Info</h2>
-            <p class="mt-0 mb-20 c-grey fs-15">Social Media Information</p>
-            <div class="d-flex align-center mb-15">
-              <i class="fa-brands fa-twitter center-flex c-grey"></i>
-              <input
-                class="w-full"
-                type="text"
-                placeholder="Twitter Username"
-              />
-            </div>
-            <div class="d-flex align-center mb-15">
-              <i class="fa-brands fa-facebook-f center-flex c-grey"></i>
-              <input
-                class="w-full"
-                type="text"
-                placeholder="Facebook Username"
-              />
-            </div>
-            <div class="d-flex align-center mb-15">
-              <i class="fa-brands fa-linkedin center-flex c-grey"></i>
-              <input
-                class="w-full"
-                type="text"
-                placeholder="Linkedin Username"
-              />
-            </div>
-            <div class="d-flex align-center">
-              <i class="fa-brands fa-youtube center-flex c-grey"></i>
-              <input
-                class="w-full"
-                type="text"
-                placeholder="Youtube Username"
-              />
-            </div>
-          </div>
-          <!-- End Settings Box -->
-
-          <!-- Start Settings Box -->
-          <div class="widgets-control p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Widgets Control</h2>
-            <p class="mt-0 mb-20 c-grey fs-15">Show/Hide Widgets</p>
-            <div class="control d-flex align-center mb-15">
-              <input type="checkbox" id="one" checked="" />
-              <label for="one">Quick Draft</label>
-            </div>
-            <div class="control d-flex align-center mb-15">
-              <input type="checkbox" id="two" checked="" />
-              <label for="two">Yearly Targets</label>
-            </div>
-            <div class="control d-flex align-center mb-15">
-              <input type="checkbox" id="three" checked="" />
-              <label for="three">Tickets Statistics</label>
-            </div>
-            <div class="control d-flex align-center mb-15">
-              <input type="checkbox" id="four" checked="" />
-              <label for="four">Latest News</label>
-            </div>
-            <div class="control d-flex align-center mb-15">
-              <input type="checkbox" id="five" />
-              <label for="five">Latest Tasks</label>
-            </div>
-            <div class="control d-flex align-center mb-15">
-              <input type="checkbox" id="six" checked="" />
-              <label for="six">Top Search Items</label>
-            </div>
-          </div>
-          <!-- End Settings Box -->
-
-          <!-- Start Settings Box -->
-          <div class="backup-control p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Backup Manager</h2>
-            <p class="mt-0 mb-20 c-grey fs-15">
-              Control Backup Time And Location
-            </p>
-            <div class="date d-flex align-center mb-15">
-              <input type="radio" name="time" id="daily" checked="" />
-              <label for="daily">Daily</label>
-            </div>
-            <div class="date d-flex align-center mb-15">
-              <input type="radio" name="time" id="weekly" />
-              <label for="weekly">Weekly</label>
-            </div>
-            <div class="date d-flex align-center mb-15">
-              <input type="radio" name="time" id="monthly" />
-              <label for="monthly">Monthly</label>
-            </div>
-            <div class="servers d-flex align-center txt-c">
-              <input type="radio" name="servers" id="server-one" />
-              <div class="server mb-15 rad-10 w-full">
-                <label class="d-block m-15" for="server-one">
-                  <i class="fa-solid fa-server d-block mb-10"></i>
-                  Megaman
-                </label>
-              </div>
-              <input type="radio" name="servers" id="server-two" checked="" />
-              <div class="server mb-15 rad-10 w-full">
-                <label class="d-block m-15" for="server-two">
-                  <i class="fa-solid fa-server d-block mb-10"></i>
-                  Zero
-                </label>
-              </div>
-              <input type="radio" name="servers" id="server-three" />
-              <div class="server mb-15 rad-10 w-full">
-                <label class="d-block m-15" for="server-three">
-                  <i class="fa-solid fa-server d-block mb-10"></i>
-                  Sigma
-                </label>
-              </div>
-            </div>
-          </div>
-
-          <!-- End Settings Box -->
-        </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings · Harbor</title>
+  <meta name="description" content="Harbor, a static admin dashboard template built with HTML and CSS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/framework.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="top">
+    <div class="top-row">
+      <a class="brand" href="index.html" aria-label="Harbor home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M4 9c2.7 0 2.7-2 5.3-2s2.7 2 5.4 2 2.6-2 5.3-2"/><path d="M4 15c2.7 0 2.7-2 5.3-2s2.7 2 5.4 2 2.6-2 5.3-2"/></svg></span><span class="brand-name">Harbor</span>
+      </a>
+      <label class="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <span class="sr-only">Search</span>
+        <input type="search" placeholder="Search workspace">
+        <kbd>/</kbd>
+      </label>
+      <div class="top-actions">
+        <a class="icon-btn" href="#" aria-label="Notifications, 3 new"><i class="fa-regular fa-bell" aria-hidden="true"></i><span class="ping"></span></a>
+        <a class="me" href="profile.html">
+          <img class="avatar" src="images/avatar.png" alt="" width="32" height="32">
+          <span class="me-text"><b>Ismail Ibrahim</b><small>Admin</small></span>
+        </a>
       </div>
     </div>
-  </body>
+  </header>
+
+  <div class="tabs-wrap">
+    <nav class="tabs" aria-label="Main">
+      <div class="tabs-scroll">
+          <a class="tab" href="index.html"><i class="fa-regular fa-chart-bar" aria-hidden="true"></i><span>Dashboard</span></a>
+          <a class="tab is-active" aria-current="page" href="settings.html"><i class="fa-solid fa-gear" aria-hidden="true"></i><span>Settings</span></a>
+          <a class="tab" href="profile.html"><i class="fa-regular fa-user" aria-hidden="true"></i><span>Profile</span></a>
+          <a class="tab" href="projects.html"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><span>Projects</span></a>
+          <a class="tab" href="courses.html"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Courses</span></a>
+          <a class="tab" href="friends.html"><i class="fa-regular fa-circle-user" aria-hidden="true"></i><span>Friends</span></a>
+          <a class="tab" href="files.html"><i class="fa-regular fa-folder" aria-hidden="true"></i><span>Files</span></a>
+          <a class="tab" href="plans.html"><i class="fa-regular fa-credit-card" aria-hidden="true"></i><span>Plans</span></a>
+      </div>
+      <a class="tabs-storage" href="plans.html" aria-label="Storage: 16.1 of 20 GB used">
+        <span class="num">16.1 / 20 GB</span>
+        <span class="bar bar-dark"><span style="width:80%"></span></span>
+      </a>
+    </nav>
+  </div>
+
+  <main class="content" id="content">
+    <div class="page-head">
+      <div>
+        <p class="crumb">Account</p>
+        <h1>Settings</h1>
+        <p class="sub">Workspace, security and backup preferences.</p>
+      </div>
+      <div class="page-actions"><a class="btn" href="#">Discard</a><a class="btn btn-primary" href="#">Save changes</a></div>
+    </div>
+        <div class="settings">
+          <section class="card">
+            <header class="card-head"><div><h2>Site control</h2><p>Open or close the site for visitors</p></div></header>
+            <div class="card-body form-stack">
+              <div class="setting">
+                <div><p class="item-title">Website status</p><p class="item-sub">Visitors can browse and sign up</p></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Website open"><span class="track"></span></label>
+              </div>
+              <label class="field"><span>Closed message</span><textarea class="textarea" rows="3" placeholder="Shown to visitors while the site is closed"></textarea></label>
+            </div>
+          </section>
+
+          <section class="card">
+            <header class="card-head"><div><h2>General info</h2><p>Your name and contact email</p></div></header>
+            <div class="card-body form-stack">
+              <div class="form-row">
+                <label class="field"><span>First name</span><input class="input" type="text" value="Ismail"></label>
+                <label class="field"><span>Last name</span><input class="input" type="text" value="Ibrahim"></label>
+              </div>
+              <div class="field">
+                <span class="row-between"><span>Email</span><a class="link" href="#">Change</a></span>
+                <input class="input" type="email" value="ismailibrahim6268@gmail.com" disabled aria-label="Email">
+              </div>
+            </div>
+          </section>
+
+          <section class="card">
+            <header class="card-head"><div><h2>Security</h2><p>Password and sign-in options</p></div></header>
+            <div class="card-body settings-list">
+              <div class="setting">
+                <div><p class="item-title">Password</p><p class="item-sub">Last changed <span class="num">25/10/2021</span></p></div>
+                <a class="btn btn-sm" href="#">Change</a>
+              </div>
+              <div class="setting">
+                <div><p class="item-title">Two-factor authentication</p><p class="item-sub">Ask for a code on new devices</p></div>
+                <label class="switch"><input type="checkbox" aria-label="Two-factor authentication"><span class="track"></span></label>
+              </div>
+              <div class="setting">
+                <div><p class="item-title">Devices</p><p class="item-sub">3 devices are signed in</p></div>
+                <a class="btn btn-sm" href="#">Manage</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="card">
+            <header class="card-head"><div><h2>Links</h2><p>Shown on your public profile</p></div></header>
+            <div class="card-body form-grid">
+              <div class="field field-wide"><span class="row-between"><label for="link-website">Website</label><a class="link" href="https://ismailibrahim.tech/" target="_blank" rel="noopener">Open</a></span><span class="input-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i><input class="input" id="link-website" type="text" placeholder="Website" value="ismailibrahim.tech"></span></div>
+              <div class="field"><span class="row-between"><label for="link-linkedin">LinkedIn</label><a class="link" href="https://www.linkedin.com/in/ismail-ibrahim-i11/" target="_blank" rel="noopener">Open</a></span><span class="input-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><input class="input" id="link-linkedin" type="text" placeholder="LinkedIn" value="ismail-ibrahim-i11"></span></div>
+              <div class="field"><span class="row-between"><label for="link-github">GitHub</label><a class="link" href="https://github.com/1IsmailIbrahim" target="_blank" rel="noopener">Open</a></span><span class="input-icon"><i class="fa-brands fa-github" aria-hidden="true"></i><input class="input" id="link-github" type="text" placeholder="GitHub" value="1IsmailIbrahim"></span></div>
+            </div>
+          </section>
+
+          <section class="card">
+            <header class="card-head"><div><h2>Widgets control</h2><p>Choose what the dashboard shows</p></div></header>
+            <div class="card-body checks">
+              <label class="check"><input type="checkbox" checked><span>Quick draft</span></label>
+              <label class="check"><input type="checkbox" checked><span>Yearly targets</span></label>
+              <label class="check"><input type="checkbox" checked><span>Tickets statistics</span></label>
+              <label class="check"><input type="checkbox" checked><span>Latest news</span></label>
+              <label class="check"><input type="checkbox"><span>Latest tasks</span></label>
+              <label class="check"><input type="checkbox" checked><span>Top search items</span></label>
+            </div>
+          </section>
+
+          <section class="card">
+            <header class="card-head"><div><h2>Backup manager</h2><p>How often and where backups go</p></div></header>
+            <div class="card-body form-stack">
+              <div class="segmented" role="radiogroup" aria-label="Backup frequency">
+                <label><input type="radio" name="freq" checked><span>Daily</span></label>
+                <label><input type="radio" name="freq"><span>Weekly</span></label>
+                <label><input type="radio" name="freq"><span>Monthly</span></label>
+              </div>
+              <div class="choices" role="radiogroup" aria-label="Backup server">
+                <label class="choice"><input type="radio" name="server" checked><span class="choice-box"><i class="fa-solid fa-server" aria-hidden="true"></i><b>Megaman</b><small>Frankfurt · 2 TB</small></span></label>
+                <label class="choice"><input type="radio" name="server"><span class="choice-box"><i class="fa-solid fa-server" aria-hidden="true"></i><b>Zero</b><small>Dublin · 1 TB</small></span></label>
+                <label class="choice"><input type="radio" name="server"><span class="choice-box"><i class="fa-solid fa-server" aria-hidden="true"></i><b>Sigma</b><small>Virginia · 4 TB</small></span></label>
+              </div>
+            </div>
+          </section>
+        </div>
+  </main>
+</body>
 </html>

@@ -1,456 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Files</title>
-    <link rel="stylesheet" href="css/all.min.css" />
-    <link rel="stylesheet" href="css/framework.css" />
-    <link rel="stylesheet" href="css/master.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div class="page d-flex">
-      <div class="sidebar bg-white p-20 p-relative">
-        <h3 class="p-relative txt-c mt-0">Ismail</h3>
-        <ul>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="index.html"
-            >
-              <i class="fa-regular fa-chart-bar fa-fw"></i>
-              <span>Dashboard</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="settings.html"
-            >
-              <i class="fa-solid fa-gear fa-fw"></i>
-              <span>Settings</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="profile.html"
-            >
-              <i class="fa-regular fa-user fa-fw"></i>
-              <span>Profile</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="projects.html"
-            >
-              <i class="fa-solid fa-diagram-project fa-fw"></i>
-              <span>Projects</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="courses.html"
-            >
-              <i class="fa-solid fa-graduation-cap fa-fw"></i>
-              <span>Courses</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="friends.html"
-            >
-              <i class="fa-regular fa-circle-user fa-fw"></i>
-              <span>Friends</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="active d-flex align-center fs-14 c-black rad-6 p-10"
-              href="files.html"
-            >
-              <i class="fa-regular fa-file fa-fw"></i>
-              <span>Files</span>
-            </a>
-          </li>
-          <li>
-            <a
-              class="d-flex align-center fs-14 c-black rad-6 p-10"
-              href="plans.html"
-            >
-              <i class="fa-regular fa-credit-card fa-fw"></i>
-              <span>Plans</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-      <div class="content w-full">
-        <!-- Start Head -->
-        <div class="head bg-white p-15 between-flex">
-          <div class="search p-relative">
-            <input class="p-10" type="search" placeholder="Type A Keyword" />
-          </div>
-          <div class="icons d-flex align-center">
-            <span class="notification p-relative">
-              <i class="fa-regular fa-bell fa-lg"></i>
-            </span>
-            <img src="images/avatar.png" alt="" />
-          </div>
-        </div>
-        <!-- End Head -->
-        <h1 class="p-relative">Files</h1>
-        <div class="files-page d-flex m-20 gap-20">
-          <div class="files-stats p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-15 txt-c-mobile">Files Statistics</h2>
-            <div class="d-flex align-center border-eee p-10 rad-6 mb-15 fs-13">
-              <i
-                class="fa-regular fa-file-pdf fa-lg blue center-flex c-blue icon"
-              ></i>
-              <div class="info">
-                <span>PDF Files</span>
-                <span class="c-grey d-block mt-5">130</span>
-              </div>
-              <div class="size c-grey">6.5GB</div>
-            </div>
-            <div class="d-flex align-center border-eee p-10 rad-6 mb-15 fs-13">
-              <i
-                class="fa-regular fa-images fa-lg green center-flex c-green icon"
-              ></i>
-              <div class="info">
-                <span>Images</span>
-                <span class="c-grey d-block mt-5">115 Files</span>
-              </div>
-              <div class="size c-grey">3.5GB</div>
-            </div>
-            <div class="d-flex align-center border-eee p-10 rad-6 mb-15 fs-13">
-              <i
-                class="fa-regular fa-file-word fa-lg red center-flex c-red icon"
-              ></i>
-              <div class="info">
-                <span>Word Files</span>
-                <span class="c-grey d-block mt-5">110 Files</span>
-              </div>
-              <div class="size c-grey">3.2GB</div>
-            </div>
-            <div class="d-flex align-center border-eee p-10 rad-6 fs-13">
-              <i
-                class="fa-solid fa-file-csv fa-lg orange center-flex c-orange icon"
-              ></i>
-              <div class="info">
-                <span>CSV Files</span>
-                <span class="c-grey d-block mt-5">99 Files</span>
-              </div>
-              <div class="size c-grey">2.9GB</div>
-            </div>
-            <a
-              class="upload bg-blue c-white fs-13 rad-6 d-block w-fit"
-              href="#"
-            >
-              <i class="fa-solid fa-angles-up mr-10"></i>
-              Upload
-            </a>
-          </div>
-          <div class="files-content d-grid gap-20">
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/pdf.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.pdf</div>
-              <p class="c-grey fs-13">Ismail</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>20/06/2020</span>
-                <span>5.5MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/avi.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.avi</div>
-              <p class="c-grey fs-13">Admin</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>12.5MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/eps.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.eps</div>
-              <p class="c-grey fs-13">Uploader</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>2.7MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/psd.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.psd</div>
-              <p class="c-grey fs-13">Ismail</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>15.1MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/dll.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.dll</div>
-              <p class="c-grey fs-13">Coder</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>2.2MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/png.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.png</div>
-              <p class="c-grey fs-13">Designer</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>1.1MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/dll.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.dll</div>
-              <p class="c-grey fs-13">Coder</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>2.2MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/png.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.png</div>
-              <p class="c-grey fs-13">Designer</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>1.1MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/psd.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.psd</div>
-              <p class="c-grey fs-13">Ismail</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>15.1MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/pdf.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.pdf</div>
-              <p class="c-grey fs-13">Ismail</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>5.5MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/avi.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.avi</div>
-              <p class="c-grey fs-13">Admin</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>12.5MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/eps.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.eps</div>
-              <p class="c-grey fs-13">Uploader</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>2.7MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/pdf.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.pdf</div>
-              <p class="c-grey fs-13">Ismail</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>5.5MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/avi.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.avi</div>
-              <p class="c-grey fs-13">Admin</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>12.5MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/eps.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.eps</div>
-              <p class="c-grey fs-13">Uploader</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>2.7MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/psd.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.psd</div>
-              <p class="c-grey fs-13">Ismail</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>15.1MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/dll.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.dll</div>
-              <p class="c-grey fs-13">Coder</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>2.2MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/png.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.png</div>
-              <p class="c-grey fs-13">Designer</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>1.1MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/dll.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.dll</div>
-              <p class="c-grey fs-13">Coder</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>2.2MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/png.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.png</div>
-              <p class="c-grey fs-13">Designer</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>1.1MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/psd.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.psd</div>
-              <p class="c-grey fs-13">Ismail</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>15.1MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/pdf.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.pdf</div>
-              <p class="c-grey fs-13">Ismail</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>5.5MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/avi.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.avi</div>
-              <p class="c-grey fs-13">Admin</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>12.5MB</span>
-              </div>
-            </div>
-            <div class="file bg-white p-10 rad-10">
-              <i class="fa-solid fa-download c-grey p-absolute"></i>
-              <div class="icon txt-c">
-                <img class="mt-15 mb-15" src="images/eps.svg" alt="" />
-              </div>
-              <div class="txt-c mb-10 fs-14">my-file.eps</div>
-              <p class="c-grey fs-13">Uploader</p>
-              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
-                <span>16/5/2021</span>
-                <span>2.7MB</span>
-              </div>
-            </div>
-          </div>
-        </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Files · Harbor</title>
+  <meta name="description" content="Harbor, a static admin dashboard template built with HTML and CSS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/framework.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="top">
+    <div class="top-row">
+      <a class="brand" href="index.html" aria-label="Harbor home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M4 9c2.7 0 2.7-2 5.3-2s2.7 2 5.4 2 2.6-2 5.3-2"/><path d="M4 15c2.7 0 2.7-2 5.3-2s2.7 2 5.4 2 2.6-2 5.3-2"/></svg></span><span class="brand-name">Harbor</span>
+      </a>
+      <label class="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <span class="sr-only">Search</span>
+        <input type="search" placeholder="Search workspace">
+        <kbd>/</kbd>
+      </label>
+      <div class="top-actions">
+        <a class="icon-btn" href="#" aria-label="Notifications, 3 new"><i class="fa-regular fa-bell" aria-hidden="true"></i><span class="ping"></span></a>
+        <a class="me" href="profile.html">
+          <img class="avatar" src="images/avatar.png" alt="" width="32" height="32">
+          <span class="me-text"><b>Ismail Ibrahim</b><small>Admin</small></span>
+        </a>
       </div>
     </div>
-  </body>
+  </header>
+
+  <div class="tabs-wrap">
+    <nav class="tabs" aria-label="Main">
+      <div class="tabs-scroll">
+          <a class="tab" href="index.html"><i class="fa-regular fa-chart-bar" aria-hidden="true"></i><span>Dashboard</span></a>
+          <a class="tab" href="settings.html"><i class="fa-solid fa-gear" aria-hidden="true"></i><span>Settings</span></a>
+          <a class="tab" href="profile.html"><i class="fa-regular fa-user" aria-hidden="true"></i><span>Profile</span></a>
+          <a class="tab" href="projects.html"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><span>Projects</span></a>
+          <a class="tab" href="courses.html"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Courses</span></a>
+          <a class="tab" href="friends.html"><i class="fa-regular fa-circle-user" aria-hidden="true"></i><span>Friends</span></a>
+          <a class="tab is-active" aria-current="page" href="files.html"><i class="fa-regular fa-folder" aria-hidden="true"></i><span>Files</span></a>
+          <a class="tab" href="plans.html"><i class="fa-regular fa-credit-card" aria-hidden="true"></i><span>Plans</span></a>
+      </div>
+      <a class="tabs-storage" href="plans.html" aria-label="Storage: 16.1 of 20 GB used">
+        <span class="num">16.1 / 20 GB</span>
+        <span class="bar bar-dark"><span style="width:80%"></span></span>
+      </a>
+    </nav>
+  </div>
+
+  <main class="content" id="content">
+    <div class="page-head">
+      <div>
+        <p class="crumb">Workspace</p>
+        <h1>Files</h1>
+        <p class="sub">454 files across four types.</p>
+      </div>
+      
+    </div>
+        <div class="files-layout">
+          <aside class="card files-stats">
+            <header class="card-head"><div><h2>Storage</h2><p><span class="num">16.1 GB</span> of 20 GB used</p></div></header>
+            <div class="card-body">
+              <div class="segbar" aria-hidden="true"><span class="seg seg-bad" style="width:41%"></span><span class="seg seg-ok" style="width:22%"></span><span class="seg seg-accent" style="width:20%"></span><span class="seg seg-warn" style="width:17%"></span></div>
+              <ul class="list">
+              <li><span class="tone tone-bad"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i></span><div class="grow"><p class="item-title">PDF files</p><p class="item-sub"><span class="num">130</span> files</p></div><span class="num small">6.5 GB</span></li>
+              <li><span class="tone tone-ok"><i class="fa-regular fa-image" aria-hidden="true"></i></span><div class="grow"><p class="item-title">Images</p><p class="item-sub"><span class="num">115</span> files</p></div><span class="num small">3.5 GB</span></li>
+              <li><span class="tone tone-accent"><i class="fa-regular fa-file-word" aria-hidden="true"></i></span><div class="grow"><p class="item-title">Word files</p><p class="item-sub"><span class="num">110</span> files</p></div><span class="num small">3.2 GB</span></li>
+              <li><span class="tone tone-warn"><i class="fa-solid fa-file-csv" aria-hidden="true"></i></span><div class="grow"><p class="item-title">CSV files</p><p class="item-sub"><span class="num">99</span> files</p></div><span class="num small">2.9 GB</span></li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="#"><i class="fa-solid fa-arrow-up-from-bracket" aria-hidden="true"></i> Upload</a>
+            </div>
+          </aside>
+          <div class="files-grid">
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download brand-guidelines.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/pdf.svg" alt="" width="44" height="44">
+              <h2 title="brand-guidelines.pdf">brand-guidelines.pdf</h2>
+              <div class="file-meta"><span>Ismail</span><span class="num">5.5 MB</span></div>
+              <p class="item-sub num">20/06/2020</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download launch-teaser.avi"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/avi.svg" alt="" width="44" height="44">
+              <h2 title="launch-teaser.avi">launch-teaser.avi</h2>
+              <div class="file-meta"><span>Admin</span><span class="num">12.5 MB</span></div>
+              <p class="item-sub num">16/05/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download logo-mark.eps"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/eps.svg" alt="" width="44" height="44">
+              <h2 title="logo-mark.eps">logo-mark.eps</h2>
+              <div class="file-meta"><span>Uploader</span><span class="num">2.7 MB</span></div>
+              <p class="item-sub num">16/05/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download landing-hero.psd"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/psd.svg" alt="" width="44" height="44">
+              <h2 title="landing-hero.psd">landing-hero.psd</h2>
+              <div class="file-meta"><span>Ismail</span><span class="num">15.1 MB</span></div>
+              <p class="item-sub num">16/05/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download render-core.dll"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/dll.svg" alt="" width="44" height="44">
+              <h2 title="render-core.dll">render-core.dll</h2>
+              <div class="file-meta"><span>Coder</span><span class="num">2.2 MB</span></div>
+              <p class="item-sub num">16/05/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download team-photo.png"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/png.svg" alt="" width="44" height="44">
+              <h2 title="team-photo.png">team-photo.png</h2>
+              <div class="file-meta"><span>Designer</span><span class="num">1.1 MB</span></div>
+              <p class="item-sub num">16/05/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download source-code.zip"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/zip.svg" alt="" width="44" height="44">
+              <h2 title="source-code.zip">source-code.zip</h2>
+              <div class="file-meta"><span>Coder</span><span class="num">8.9 MB</span></div>
+              <p class="item-sub num">18/05/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download invoice-0421.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/pdf.svg" alt="" width="44" height="44">
+              <h2 title="invoice-0421.pdf">invoice-0421.pdf</h2>
+              <div class="file-meta"><span>Ismail</span><span class="num">0.4 MB</span></div>
+              <p class="item-sub num">21/05/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download course-cards.psd"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/psd.svg" alt="" width="44" height="44">
+              <h2 title="course-cards.psd">course-cards.psd</h2>
+              <div class="file-meta"><span>Designer</span><span class="num">9.8 MB</span></div>
+              <p class="item-sub num">24/05/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download lesson-12.avi"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/avi.svg" alt="" width="44" height="44">
+              <h2 title="lesson-12.avi">lesson-12.avi</h2>
+              <div class="file-meta"><span>Admin</span><span class="num">48.2 MB</span></div>
+              <p class="item-sub num">02/06/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download icons-set.eps"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/eps.svg" alt="" width="44" height="44">
+              <h2 title="icons-set.eps">icons-set.eps</h2>
+              <div class="file-meta"><span>Uploader</span><span class="num">3.1 MB</span></div>
+              <p class="item-sub num">05/06/2021</p>
+            </article>
+            <article class="card file">
+              <a class="icon-btn icon-btn-sm file-dl" href="#" aria-label="Download audio-codec.dll"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+              <img src="images/dll.svg" alt="" width="44" height="44">
+              <h2 title="audio-codec.dll">audio-codec.dll</h2>
+              <div class="file-meta"><span>Coder</span><span class="num">1.6 MB</span></div>
+              <p class="item-sub num">09/06/2021</p>
+            </article>
+          </div>
+        </div>
+  </main>
+</body>
 </html>
